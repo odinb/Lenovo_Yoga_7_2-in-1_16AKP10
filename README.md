@@ -281,7 +281,7 @@ or<br />
 `sudo dmidecode -s bios-version`<br />
 `QXCN22WW`
 
-# Get serial:
+### Get serial:
 `sudo dmidecode -s system-serial-number`<br />
 
 Verify with webpage if manual update needed, or wait for Lenovo to release (wishful thinking?):<br />
